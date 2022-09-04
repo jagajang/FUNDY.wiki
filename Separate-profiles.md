@@ -14,10 +14,18 @@ There is no environment separation before. This job is required to avoid the int
 | Real | Release env. |
 
 # Implement
-TBA
+TBA by 최재원님
 
 # How to apply
-TBA
+
+## Intellij
+TBA by 고성빈님
+
+## CLI(gradlew)
+TBA by 문상영님
+
+# How to add or remove env.
+TBA by 이윤수님
 
 # Reference
 - [Blog 1](http://blog.engintruder.com/313)
