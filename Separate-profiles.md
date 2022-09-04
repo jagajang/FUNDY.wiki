@@ -21,4 +21,4 @@ TBA
 
 # Reference
 - [Blog 1](http://blog.engintruder.com/313)
-- [Blog 2](https://blog.jiniworld.me/85)
+- [Blog 2](https://velog.io/@harry-jang/SpringBoot-Gradle%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-profile%EB%B3%84-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
