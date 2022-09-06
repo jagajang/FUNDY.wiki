@@ -20,7 +20,7 @@ TBA by 최재원님
 
 ## Intellij
 - 우측 상단 Run/Debug Configuratuion 항목 - Edit Configuration 클릭<br/>
-<img src="https://user-images.githubusercontent.com/23334262/188528004-9eba9ba9-c0e7-486d-a439-1bcb47ee8d08.png" widht="500" height="250"/><br/>
+<img src="https://user-images.githubusercontent.com/23334262/188528004-9eba9ba9-c0e7-486d-a439-1bcb47ee8d08.png" widht="650" height="270"/><br/>
 
 - active profile 항목에 원하는 profile 환경 추가 (사진에서는 dev 환경에서 수행)<br/>
 <img src="https://user-images.githubusercontent.com/23334262/188528929-51402058-2b73-4c1b-9888-b4ab248263ea.PNG" width="600" height="200"/><br/>
