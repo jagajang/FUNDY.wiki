@@ -14,9 +14,7 @@
 ### Background
 
 There is no DB schema before.
-This job is required to make base schema
-
-This job is required to avoid the interference between real and test environment
+This job is required to make base schema and dummy data.
 
 ## Development
 
