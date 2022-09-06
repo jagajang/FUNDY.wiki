@@ -2,7 +2,7 @@
 
 각 feature 별 미팅 기록은 feature 페이지에 작성해주시기 바랍니다.
 
-- <a href="">Meeting Template</a>
+- <a href="https://gitbug.com/jagajang/FUNDY/wiki/Meeting-Template">Meeting Template</a>
 
 - <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-1">[09.04] 1차 미팅</a>
 - <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-2">[09.06] 2차 미팅</a>
