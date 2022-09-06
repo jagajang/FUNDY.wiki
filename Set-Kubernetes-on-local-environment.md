@@ -25,7 +25,7 @@ The component requires some other servers including DB server. It is inconvenien
 #### yaml
 Configuration files should be prepared. Creation and destruction script for cluster are also needed.
 #### Intellij integration
-Integrate Intellij so that developers can easily deploy the code.
+Integrate Intellij so that developers can easily deploy the code. Have to check whether the cluster and each server(pod) exist. Initialize each server only if they are not being executed. Note that if the core server is running, this server should be replaced.
 #### Wiki
 Documentation on how to run Kubernetes and how to add servers in the cluster are required.
 
