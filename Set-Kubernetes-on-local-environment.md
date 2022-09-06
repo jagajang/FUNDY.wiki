@@ -21,8 +21,19 @@ The component requires some other servers including DB server. It is inconvenien
 
 ## Development
 
-### 개발 항목 1
-### 개발 항목 2
+### Kubernetes
+#### yaml
+Configuration files should be prepared. Creation and destruction script are also needed.
+#### Intellij integration
+Integrate Intellij so that developers can easily deploy the code.
+#### Wiki
+Documentation on how to run Kubernetes and how to add servers in the cluster is required.
+
+### Servers
+#### Core Server
+The main server. (This repository)
+#### DB server
+DB server must have static IP or domain name in order to be accessed by the main server.
 
 ## Issues
 - [Set k8s on local env.](https://github.com/jagajang/FUNDY/issues/11)
