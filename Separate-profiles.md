@@ -33,7 +33,9 @@ TBA by 최재원님
 
 
 ## CLI(gradlew)
-TBA by 문상영님
+- 프로젝트 루트 디렉토리에서 명령어 수행<br/>
+<img src="https://user-images.githubusercontent.com/58156471/188637698-7fcd9d5d-3d5c-4e61-8f04-04617225c0ae.png" width="650" />
+<br/>
 
 # How to add or remove env.
 TBA by 이윤수님
