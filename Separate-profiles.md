@@ -26,7 +26,7 @@ TBA by 최재원님
 <img src="https://user-images.githubusercontent.com/23334262/188528929-51402058-2b73-4c1b-9888-b4ab248263ea.PNG" width="600" height="200"/><br/>
 
 - 실행 결과<br/>
-<img src="https://user-images.githubusercontent.com/23334262/188528936-3b9fa482-f61d-486a-964f-3ad557ca8080.PNG" width="800" height="200"/><br/>
+<img src="https://user-images.githubusercontent.com/23334262/188528936-3b9fa482-f61d-486a-964f-3ad557ca8080.PNG" width="850" height="200"/><br/>
 
 
 ## CLI(gradlew)
