@@ -3,21 +3,23 @@
 
 Who participated in developing this feature
 
-Place name of the leader at first
-
-ex)
 |participants|
 |-|
-|김리더|
-|박팀원|
+|최재원(Leader)|
+|고성빈|
+|권기윤|
+|김혁준|
+|문상영|
+|이윤수|
 
 ### Period
 
-From and until when this feature is developed
+6 Sep, 2022 ~ Present
 
 ### Background
 
-Why this feature needs to be developed
+The component requires some other servers including DB server. It is inconvenient to set servers whenever test is executed on local. Also it is important to uniform develop environment to prevent unexpected bugs which appear only in certain condition.
+
 
 ## Development
 
@@ -25,11 +27,8 @@ Why this feature needs to be developed
 ### 개발 항목 2
 
 ## Issues
-- [Issue 이름](링크)
+- [Set k8s on local env.](https://github.com/jagajang/FUNDY/issues/11)
 
 ## Reference
 
-Where you get data
-
-link example
-- [Google](http://google.com)
+- [Kubernetes](https://kubernetes.io/ko/)
