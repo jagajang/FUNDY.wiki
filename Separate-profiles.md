@@ -1,3 +1,6 @@
+# Period
+09.04 ~ ongoing
+
 # Background
 
 There is no environment separation before. This job is required to avoid the interference between real and test environment.
