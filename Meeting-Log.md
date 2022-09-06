@@ -2,4 +2,4 @@
 
 각 feature 별 미팅 기록은 feature 페이지에 작성해주시기 바랍니다.
 
-- <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-Log">1차 미팅</a>
+- <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-1">1차 미팅</a>
