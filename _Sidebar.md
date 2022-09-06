@@ -1,1 +1,2 @@
-<a href="https://github.com/jagajang/FUNDY/wiki/Meeting-Log">1차 미팅</a>
+- <a href="https://github.com/jagajang/FUNDY/wiki/Home">main page</a>
+- <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-Log">meeting logs</a>
