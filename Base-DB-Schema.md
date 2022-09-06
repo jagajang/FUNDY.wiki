@@ -24,6 +24,7 @@ This job is required to avoid the interference between real and test environment
 
 TBA by 3 ppl<br/>
 
+<b>테이블명</b>
 | Key | Name | Type |
 |-|-|-|
 | PK | id | INT |
