@@ -1,0 +1,1 @@
+<a href="https://github.com/jagajang/FUNDY/wiki/Meeting-Log">1차 미팅</a>
