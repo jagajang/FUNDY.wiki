@@ -1,8 +1,6 @@
 ## Develop Info
 ### Participants
 
-Who participated in developing this feature
-
 |participants|
 |-|
 |최재원(Leader)|
