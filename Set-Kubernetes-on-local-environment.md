@@ -16,18 +16,18 @@
 
 ### Background
 
-The component requires some other servers including DB server. It is inconvenient to set servers whenever test is executed on local. Also it is important to uniform develop environment to prevent unexpected bugs which appear only in certain condition.
+The component requires some other servers including DB server. It is inconvenient to set servers whenever test is executed on local. Also it is important to uniform develop environment to prevent unexpected bugs which appear only in certain conditions.
 
 
 ## Development
 
 ### Kubernetes
 #### yaml
-Configuration files should be prepared. Creation and destruction script are also needed.
+Configuration files should be prepared. Creation and destruction script for cluster are also needed.
 #### Intellij integration
 Integrate Intellij so that developers can easily deploy the code.
 #### Wiki
-Documentation on how to run Kubernetes and how to add servers in the cluster is required.
+Documentation on how to run Kubernetes and how to add servers in the cluster are required.
 
 ### Servers
 #### Core Server
