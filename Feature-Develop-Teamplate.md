@@ -1,4 +1,5 @@
-# Participants
+## Develop Info
+### Participants
 
 Who participated in developing this feature
 
@@ -10,20 +11,23 @@ ex)
 |김리더|
 |박팀원|
 
-# Period
+### Period
 
 From and until when this feature is developed
 
-# Background
+### Background
 
 Why this feature needs to be developed
 
-# Development
+## Development
 
-## 개발 항목 1
-## 개발 항목 2
+### 개발 항목 1
+### 개발 항목 2
 
-# Reference
+## Issues
+- [Issue 이름](링크)
+
+## Reference
 
 Where you get data
 
