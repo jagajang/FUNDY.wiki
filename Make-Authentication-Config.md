@@ -13,7 +13,7 @@ ex)
 
 ### Period
 
-From and until when this feature is developed
+22.09.05~22.09.08
 
 ### Background
 
