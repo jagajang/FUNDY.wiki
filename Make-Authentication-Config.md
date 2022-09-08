@@ -3,8 +3,8 @@
 
 |participants|
 |-|
-|김두호/이윤수(Leader)|
-|김두호/이윤수|
+|이윤수(Leader)|
+|김두호|
 |고성빈|
 
 ### Period
