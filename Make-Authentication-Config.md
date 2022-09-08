@@ -29,8 +29,8 @@ SecurityConfig 코드 & 설명
 
 ## Further Development
 
-### UserDetailsService 적용해 입력 정보를 DB와 비교
-### xml config 파일 작성 & 적용
+- UserDetailsService 적용해 입력 정보를 DB와 비교 <br/>
+- xml config 파일 작성 & 적용 <br/>
 
 ## Issues
 - [Make Authentication Config & login Page & Service Dummy](https://github.com/jagajang/FUNDY/issues/13)
