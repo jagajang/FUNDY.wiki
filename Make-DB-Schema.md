@@ -1,4 +1,5 @@
 ## Develop Info
+
 ### Participants
 |participants|
 |-|
@@ -14,8 +15,11 @@
 
 ### Background
 
-There is no DB schema before.
-This job is required to make base schema and dummy data.
+There is no DB schema before. <br/>
+This job is required to make base schema and dummy data. <br/>
+
+To build base schema fast, we make SQL query files so that developers can execute DB_init.sql file to set schema. <br/>
+Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which ORM to use yet.) <br/>
 
 ## Development
 
@@ -39,13 +43,23 @@ TBA by 2 ppl
 
 create database FUNDY;
 use FUNDY;
+
+create table user_info (
+    colname type [option],
+    ...
+    primary key (key_column_name)
+);
 ```
+
+## Further Development
+
+- enhance schema t
+- select tables to 
+- 추후 개선 사항 2
+
 
 ## Issues
 - [Make SQL queries to build Schema](https://github.com/jagajang/FUNDY/issues/12)
 
 ## Reference
 - [example link(Google)](http://google.com)
-
-
-
