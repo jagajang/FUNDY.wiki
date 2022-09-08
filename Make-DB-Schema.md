@@ -24,11 +24,11 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 
 ### Relational Schema
 
-<b>테이블명</b>
-| Key | Name | Type |
-|-|-|-|
-| PK | id | INT |
-| | name | String |
+<b>user</b>
+| Field | Type | Key | Null |
+|-|-|-|-|
+| uuid | INT | PK | NO |
+| | | |
 
 
 ### SQL Queries
