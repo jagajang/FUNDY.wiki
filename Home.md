@@ -2,7 +2,7 @@ Welcome to the FUNDY wiki!
 
 ## Features
 
-- <a href="https://github.com/jagajang/FUNDY/wiki/Feature-Develop-Teamplate">Feature Develop Template(not fixed yet)</a>
+- <a href="https://github.com/jagajang/FUNDY/wiki/Feature-Develop-Teamplate">Feature Develop Template</a>
 
 ### Developing Features
 - <a href="https://github.com/jagajang/FUNDY/wiki/Separate-profiles">Seperate Profiles</a>
