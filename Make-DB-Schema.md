@@ -26,8 +26,6 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 
 ### Relational Schema
 
-TBA by 3 ppl<br/>
-
 <b>테이블명</b>
 | Key | Name | Type |
 |-|-|-|
@@ -36,8 +34,6 @@ TBA by 3 ppl<br/>
 
 
 ### SQL Queries
-
-TBA by 2 ppl
 
 ```sql
 # DB_init.sql
