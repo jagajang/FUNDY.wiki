@@ -13,7 +13,7 @@
 
 ### Background
 
-왜 해당 feature가 필요한 지 개발해야 하는지 <br/>
+왜 해당 feature를 개발해야 하는지 <br/>
 그리고 왜 feature 개발을 위해 이 기술 스택을 사용했는지 <br/>
 
 ## Development
