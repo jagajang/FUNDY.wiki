@@ -18,7 +18,8 @@
 There is no DB schema before. <br/>
 This job is required to make base schema and dummy data. <br/>
 
-To build base schema fast, we make SQL query files so that developers can execute DB_init.sql file to set schema. <br/>
+Developers can execute DB_init.sql file to set schema. <br/>
+
 Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which ORM to use yet.) <br/>
 
 ## Development
@@ -53,9 +54,9 @@ create table user_info (
 
 ## Further Development
 
-- enhance schema t
-- select tables to 
-- 추후 개선 사항 2
+- enhance schema
+- switch some tables to NoSQL
+- change DB_init.sql to SQL ORM
 
 
 ## Issues
