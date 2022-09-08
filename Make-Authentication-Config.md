@@ -24,8 +24,10 @@ build.gradle Dependencies에 추가한 거
 
 ### Authentication Config
 
-SecurityConfig 코드 & 설명
+SecurityConfig 코드 & 설명 <br/>
 (노션 참고해 작성)
+
+### login Page & Form Post Check
 
 ## Further Development
 
