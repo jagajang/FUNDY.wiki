@@ -1,35 +1,42 @@
 ## Develop Info
 ### Participants
 
-Who participated in developing this feature
-
-Place name of the leader at first
-
-ex)
 |participants|
 |-|
-|김리더|
-|박팀원|
+|김두호/이윤수(Leader)|
+|김두호/이윤수|
+|고성빈|
 
 ### Period
 
-22.09.05~22.09.08
+22.09.01 ~ 22.09.08 <br/>
 
 ### Background
 
-Why this feature needs to be developed
+왜 해당 feature가 필요한 지 개발해야 하는지 <br/>
+그리고 왜 feature 개발을 위해 이 기술 스택을 사용했는지 <br/>
 
 ## Development
 
-### 개발 항목 1
-### 개발 항목 2
+### Spring Security 적용하기
+
+build.gradle Dependencies에 추가한 거
+
+### Authentication Config
+
+SecurityConfig 코드 & 설명
+(노션 참고해 작성)
+
+## Further Development
+
+### UserDetailsService 적용해 입력 정보를 DB와 비교
+### xml config 파일 작성 & 적용
 
 ## Issues
-- [Issue 이름](링크)
+- [Make Authentication Config & login Page & Service Dummy](https://github.com/jagajang/FUNDY/issues/13)
 
 ## Reference
 
-Where you get data
-
-link example
-- [Google](http://google.com)
+feature 개발을 진행하기 위해 참고한 외부 사이트들
+- [블로그1](http://google.com)
+- [블로그2](http://google.com)
