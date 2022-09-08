@@ -16,8 +16,6 @@
 ### Background
 
 There is no DB schema before. <br/>
-This job is required to make base schema and dummy data. <br/>
-
 Developers can execute DB_init.sql file to set schema. <br/>
 
 Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which ORM to use yet.) <br/>
