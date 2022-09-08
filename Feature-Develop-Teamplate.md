@@ -20,7 +20,7 @@ ex) <br/>
 
 ### Background
 
-왜 해당 feature가 필요한 지 개발해야 하는지 <br/>
+왜 해당 feature이 필요한 지 <br/>
 그리고 왜 feature 개발을 위해 이 기술 스택을 사용했는지 <br/>
 
 ## Development
@@ -30,11 +30,11 @@ ex) <br/>
 
 ## Further Development
 
-### 추후 개선 사항 1
-### 추후 개선 사항 2
+- 추후 개선 사항 1
+- 추후 개선 사항 2
 
 ## Issues
-- [Issue 이름](링크)
+- [Issue 이름](이슈 링크)
 
 ## Reference
 
