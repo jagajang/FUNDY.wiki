@@ -28,7 +28,7 @@ SecurityConfig 코드 & 설명 <br/>
 (노션 참고해 작성)
 package com.fundy.core.security;
 
-```
+```java:SecurityConfig.java
 import org.springframework.context.annotation.Bean;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
