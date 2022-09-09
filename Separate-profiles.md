@@ -17,7 +17,7 @@ There is no environment separation before. This job is required to avoid the int
 | Real | Release env. |
 
 # Implement
-To minimize dependency, profile is set in gradle. If profile isn't set, "local" is set as profile. According to the profile, gradle will search resource directory for the profile. Please note that if resources are duplicated, profile's resource has priority.
+To minimize dependency, profile is set in gradle. If profile isn't set, "local" is set as profile. According to the profile, gradle will search resource directory for the profile. Please note that if resources are duplicated, profile's resource has priority. If you set profile which is unavailable, it will throw an exception.
 
 
 # How to apply
