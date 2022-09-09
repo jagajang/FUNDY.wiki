@@ -34,11 +34,11 @@ import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.web.SecurityFilterChain;
 
-@EnableWebSecurity
+@EnableWebSecurity //Spring Security 활성화
 public class SecurityConfig{
     @Bean
-    public SecurityFilterChain filterChain(HttpSecurity http) throws Exception{
-        http.authorizeRequests()
+    public SecurityFilterChain filterChain(HttpSecurity http) throws Exception{ //Http Request에 대한 Filter 구현
+        http.authorizeRequests() 
                 .anyRequest().permitAll() //-> 다른 모든 url은 인증된 사용자에 대해서만 허용
                 .and()
                 .formLogin()
@@ -48,6 +48,20 @@ public class SecurityConfig{
     }
 }
 ```
+`http.authorizeRequests()`
+리소스 접근에 대한 보안 설정을 정의합니다
+
+`.anyRequest().permitAll()` 
+따로 정의하지 않은, 모든 리소스 접근을 허용합니다
+
+`.formLogin()`
+로그인 페이지와 관련된 설정을 정의합니다
+
+`.loginPage("/login")`
+기본 로그인 페이지 url을 /login으로 정의합니다
+
+
+
 ### login Page & Form Post Check
 
 ## Further Development
