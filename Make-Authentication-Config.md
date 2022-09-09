@@ -48,16 +48,16 @@ public class SecurityConfig{
     }
 }
 ```
-`http.authorizeRequests()`
+`java : http.authorizeRequests()`
 리소스 접근에 대한 보안 설정을 정의합니다
 
-`.anyRequest().permitAll()` 
+`java : .anyRequest().permitAll()` 
 따로 정의하지 않은, 모든 리소스 접근을 허용합니다
 
-`.formLogin()`
+`java : .formLogin()`
 로그인 페이지와 관련된 설정을 정의합니다
 
-`.loginPage("/login")`
+`java : .loginPage("/login")`
 기본 로그인 페이지 url을 /login으로 정의합니다
 
 
