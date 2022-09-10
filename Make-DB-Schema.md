@@ -27,24 +27,24 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 <b>user</b>
 | Field | Type | ROLE | Nullable]
 |-|-|-|-|
-| uuid | INT | PK | NO ]
-| id | varchar(20) | UNIQUE | NO ]
-| pssword | varchar(200) | X | NO ]
-| account_uuid | varchar(20) | UNIQUE | YES ]
+| uuid | INT | PK | NO 
+| id | varchar(20) | UNIQUE | NO 
+| pssword | varchar(200) | X | NO 
+| account_uuid | varchar(20) | UNIQUE | YES 
 
 <b>account</b>
 | Field | Type | ROLE | Nullable]
 |-|-|-|-|
-| uuid | INT | PK | NO ]
-| budget | INT | X | YES ]
+| uuid | INT | PK | NO 
+| budget | INT | X | YES 
 
 <b>studyGroup</b>
 | Field | Type | ROLE | Nullable]
 |-|-|-|-|
-| uuid | INT | PK | NO ]
-| groupName | varchar(20) | UNIQUE | NO ]
-| account_uuid | int | FK(account) | NO ]
-| leader_uuid | int | FK(user) | NO ]
+| uuid | INT | PK | NO 
+| groupName | varchar(20) | UNIQUE | NO 
+| account_uuid | int | FK(account) | NO 
+| leader_uuid | int | FK(user) | NO 
 
 <b>studyLog</b>
 | Field | Type | ROLE | Nullable]
