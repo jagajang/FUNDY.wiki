@@ -27,8 +27,8 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 <b>user</b>
 | Field | Type | ROLE | Nullable
 |-|-|-|-|
-| uuid | INT | PK | NO 
-| id | varchar(20) | UNIQUE | NO 
+| **uuid | INT | PK | NO** 
+| **id | varchar(20) | UNIQUE | NO **
 | pssword | varchar(200) | X | NO 
 | account_uuid | varchar(20) | UNIQUE | YES 
 
