@@ -24,8 +24,7 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 
 ### Relational Schema
 
-<b>user</b>
-Store Information of User 
+<b>user</b> | Store Information of User 
 | Field | Type | ROLE | Nullable
 |-|-|-|-|
 | **uuid** | INT | PK | NO 
@@ -33,8 +32,7 @@ Store Information of User
 | pssword | varchar(200) | X | NO 
 | account_uuid | varchar(20) | UNIQUE | YES 
 
-<b>account</b>
-Store Information of User Bank Account
+<b>account</b> | Store Information of User Bank Account
 | Field | Type | ROLE | Nullable
 |-|-|-|-|
 | **uuid** | INT | PK | NO 
