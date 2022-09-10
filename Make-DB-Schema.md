@@ -79,71 +79,79 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 ```sql
 # DB_init.sql
 
-create database FUNDY;
+create database if not exists FUNDY;
 use FUNDY;
 
 # Objects
-create table account(
-    uuid int auto_increment,
+create table if not exists account(
+    uid int auto_increment,
     budget int,
 
-    primary key(uuid)
+    primary key(uid)
 );
 
-create table user (
-    uuid int auto_increment,
+create table if not exists user (
+    uid int auto_increment,
     id varchar(20) not null unique,
     password varchar(200) not null,
-    account_uuid int unique,
+    account_uid int unique,
 
-    primary key(uuid),
-    foreign key(account_uuid) references account(uuid)
+    primary key(uid),
+    foreign key(account_uid) references account(uid)
 );
 
-create table studyGroup (
-    uuid int auto_increment,
+create table if not exists studyGroup (
+    uid int auto_increment,
     groupName varchar(20) not null unique,
-    account_uuid int not null unique,
-    leader_uuid int not null,
+    account_uid int not null unique,
+    leader_uid int not null,
 
-    primary key(uuid),
-    foreign key(account_uuid) references account(uuid),
-    foreign key(leader_uuid) references user(uuid)
+    primary key(uid),
+    foreign key(account_uid) references account(uid),
+    foreign key(leader_uid) references user(uid)
 );
 
-create table studyLog (
-    uuid int auto_increment,
-    createdTime datetime not null,
-    content varchar(10000) not null,
-    group_uuid int not null,
+create table if not exists studyLog (
+      uid int auto_increment,
+      createdTime datetime not null,
+      content varchar(10000) not null,
+      group_uid int not null,
 
-    primary key(uuid),
-    foreign key(group_uuid) references studyGroup(uuid)
+      primary key(uid),
+      foreign key(group_uid) references studyGroup(uid)
 );
 
 # Relations
-create table member (
-    uuid int auto_increment,
-    group_uuid int not null,
-    user_uuid int not null,
+create table if not exists member (
+    group_uid int not null,
+    user_uid int not null,
 
-    primary key(uuid),
-    foreign key(group_uuid) references studyGroup(uuid),
-    foreign key(user_uuid) references user(uuid)
+    primary key(group_uid, user_uid),
+    foreign key(group_uid) references studyGroup(uid),
+    foreign key(user_uid) references user(uid)
 );
 
-create table invitation(
-    uuid int auto_increment,
+create index member_idx on member (
+    user_uid,
+    group_uid
+);
+
+create table if not exists invitation(
+
+    inviter_uid int not null,
+    invited_uid int not null,
+    group_uid int not null,
     createdTime datetime not null,
 
-    inviter_uuid int not null,
-    invited_uuid int not null,
-    group_uuid int not null,
+    primary key(invited_uid, group_uid),
+    foreign key(group_uid) references studyGroup(uid),
+    foreign key(inviter_uid) references user(uid),
+    foreign key(invited_uid) references user(uid)
+);
 
-    primary key(uuid),
-    foreign key(group_uuid) references studyGroup(uuid),
-    foreign key(inviter_uuid) references user(uuid),
-    foreign key(invited_uuid) references user(uuid)
+create index invitation_idx on invitation (
+    group_uid,
+    invited_uid
 );
 ```
 
