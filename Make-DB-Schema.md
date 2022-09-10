@@ -25,6 +25,7 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 ### Relational Schema
 
 <b>user</b>
+Store Information of User 
 | Field | Type | ROLE | Nullable
 |-|-|-|-|
 | **uuid** | INT | PK | NO 
@@ -33,12 +34,14 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 | account_uuid | varchar(20) | UNIQUE | YES 
 
 <b>account</b>
+Store Information of User Bank Account
 | Field | Type | ROLE | Nullable
 |-|-|-|-|
 | **uuid** | INT | PK | NO 
 | budget | INT | X | YES 
 
 <b>studyGroup</b>
+
 | Field | Type | ROLE | Nullable
 |-|-|-|-|
 | **uuid** | INT | PK | NO 
