@@ -146,6 +146,14 @@ create table invitation(
 );
 ```
 
+```sql
+#ADD user data to user table
+
+insert into user values(NULL, "duho", "duhoPWD", NULL);
+insert into user values(NULL, "yunsu", "yunsuPWD", NULL);
+insert into user values(NULL, "jagajang", "jagajangPWD", NULL);
+```
+
 ## Further Development
 
 - enhance schema
