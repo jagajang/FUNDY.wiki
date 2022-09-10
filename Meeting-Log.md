@@ -7,3 +7,4 @@
 - <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-1">[09.04] 1차 미팅</a>
 - <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-2">[09.06] 2차 미팅</a>
 - <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-3">[09.08] 3차 미팅</a>
+- <a href="https://github.com/jagajang/FUNDY/wiki/Meeting-4">[09.10] 4차 미팅</a>
