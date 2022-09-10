@@ -25,7 +25,7 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 ### Relational Schema
 
 <b>user</b>
-| Field | Type | ROLE | Nullable]
+| Field | Type | ROLE | Nullable
 |-|-|-|-|
 | uuid | INT | PK | NO 
 | id | varchar(20) | UNIQUE | NO 
@@ -33,13 +33,13 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 | account_uuid | varchar(20) | UNIQUE | YES 
 
 <b>account</b>
-| Field | Type | ROLE | Nullable]
+| Field | Type | ROLE | Nullable
 |-|-|-|-|
 | uuid | INT | PK | NO 
 | budget | INT | X | YES 
 
 <b>studyGroup</b>
-| Field | Type | ROLE | Nullable]
+| Field | Type | ROLE | Nullable
 |-|-|-|-|
 | uuid | INT | PK | NO 
 | groupName | varchar(20) | UNIQUE | NO 
@@ -47,30 +47,30 @@ Later this schema will be replaced to Java ORM and NoSQL ORM. (not decided which
 | leader_uuid | int | FK(user) | NO 
 
 <b>studyLog</b>
-| Field | Type | ROLE | Nullable]
+| Field | Type | ROLE | Nullable
 |-|-|-|-|
-| uuid | INT | PK | NO ]
-| createdTime | datetime | X | NO ]
-| content | varchar(10000) | X | NO ]
-| group_uuid | varchar(20) | FK(studyGroup) | YES ]
+| uuid | INT | PK | NO 
+| createdTime | datetime | X | NO 
+| content | varchar(10000) | X | NO 
+| group_uuid | varchar(20) | FK(studyGroup) | YES 
 
 ### Relations
 
 <b>member</b>
-| Field | Type | ROLE | Nullable]
+| Field | Type | ROLE | Nullable
 |-|-|-|-|
-| uuid | INT | PK | NO ]
-| group_uuid | datetime | FK(group) | NO ]
-| user_uuid | varchar(10000) | FK(user) | NO ]
+| uuid | INT | PK | NO 
+| group_uuid | datetime | FK(group) | NO 
+| user_uuid | varchar(10000) | FK(user) | NO 
 
 <b>invitation</b>
-| Field | Type | ROLE | Nullable]
+| Field | Type | ROLE | Nullable
 |-|-|-|-|
-| uuid | INT | PK | NO ]
-| createdTime | datetime | X | NO ]
-| inviter_uuid | INT | FK(user) | NO ]
-| invited_uuid| INT | FK(user) | NO ]
-| group_uuid | INT | FK(studyGroup) | NO ]
+| uuid | INT | PK | NO 
+| createdTime | datetime | X | NO 
+| inviter_uuid | INT | FK(user) | NO 
+| invited_uuid| INT | FK(user) | NO 
+| group_uuid | INT | FK(studyGroup) | NO 
 
 
 ### SQL Queries
