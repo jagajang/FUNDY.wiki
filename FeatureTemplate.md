@@ -6,13 +6,13 @@
 - <a href="https://github.com/jagajang/FUNDY/wiki/Feature-Develop-Teamplate">Feature Develop Template</a>
 
 ### 2. Issue 생성
+연관된 기능은 하나의 Issue로 통합해 관리하기 <br/>
+ex) DB 스키마 생성과 DAO 생성은 모두 database 관련 기능이므로 하나의 Issue에서 관리<br/>
 ```
 - 제목 : 개발하려는 항목
 - 내용 : Wiki : [link](Feture 위키 페이지 링크)
   * Feature 개발이 여러 Wiki 페이지에서 진행된다면 comment로 개발 내용 & 위키 링크 추가
 ```
-연관된 기능은 하나의 Issue로 통합해 관리하기 <br/>
-ex) DB 스키마 생성과 DAO 생성은 모두 database 관련 기능이므로 하나의 Issue에서 관리<br/>
 
 ### 3. Branch 생성
 - 브랜치명 : feature/개발내용
