@@ -15,7 +15,8 @@ ex) DB 스키마 생성과 DAO 생성은 모두 database 관련 기능이므로 
 ```
 
 ### 3. Branch 생성
-- 브랜치명 : feature/개발내용
+- 브랜치명 : `feature/개발내용`
+
 - Issue 생성 시 Issue 전체 내용을 관리하는 feature 추가 (ex. feature/DB)
 - Issue를 여러 commit에 걸쳐 구현하는 경우 세부 branch로 구분 (ex. feature/DB_schema, feature/DAO)
 
