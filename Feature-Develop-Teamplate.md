@@ -14,10 +14,11 @@ ex)
 
 feature 개발 기간 <br/>
 
-ex) <br/>
-<b></b> : 22.09.01 ~ ongoing <br/>
-<b></b> 22.01.01 ~ 22.12.31 <br/>
-
+ex)
+```
+22.09.01 ~ ongoing
+22.01.01 ~ 22.12.31
+```
 ### Background
 
 왜 해당 feature이 필요한 지 <br/>
